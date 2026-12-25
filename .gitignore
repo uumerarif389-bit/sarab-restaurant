@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment & Secrets (NEVER push)
+.env
+.env.*
+!*.env.example
+backend/.env
+frontend/.env
+*.local
+
+# Build & Logs
+dist/
+frontend/dist/
+*.log
+.DS_Store
+Thumbs.db
