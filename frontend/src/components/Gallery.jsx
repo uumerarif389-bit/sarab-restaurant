@@ -7,11 +7,11 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 
 const galleryItems = [
-  { image: '/img/portfolio/work1.jpg', title: 'An evening at Sarab' },
-  { image: '/img/portfolio/work2.jpg', title: 'Seasonal ingredients' },
-  { image: '/img/portfolio/work3.jpg', title: 'Crafted at the pass' },
-  { image: '/img/portfolio/work4.jpg', title: 'A sweet finish' },
-  { image: '/img/portfolio/work5.jpg', title: 'The Sarab experience' },
+  { image: `${import.meta.env.BASE_URL}img/portfolio/work1.jpg`, title: 'An evening at Sarab' },
+  { image: `${import.meta.env.BASE_URL}img/portfolio/work2.jpg`, title: 'Seasonal ingredients' },
+  { image: `${import.meta.env.BASE_URL}img/portfolio/work3.jpg`, title: 'Crafted at the pass' },
+  { image: `${import.meta.env.BASE_URL}img/portfolio/work4.jpg`, title: 'A sweet finish' },
+  { image: `${import.meta.env.BASE_URL}img/portfolio/work5.jpg`, title: 'The Sarab experience' },
 ];
 
 function Gallery() {

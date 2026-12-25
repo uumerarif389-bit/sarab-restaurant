@@ -26,7 +26,7 @@ import {
 } from 'lucide-react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
-import api from '../services/api';
+import api, { isStaticDemo } from '../services/api';
 
 const TABLE_QUERY_KEY = ['admin', 'tables'];
 const RESERVATION_QUERY_KEY = ['admin', 'reservations'];
@@ -146,7 +146,7 @@ function AdminPage() {
   }, [expireAdminSession, reservationsQuery.error, tablesQuery.error]);
 
   useEffect(() => {
-    if (!adminToken) {
+    if (!adminToken || isStaticDemo) {
       setRealtimeStatus('offline');
       return undefined;
     }

@@ -16,14 +16,14 @@ function About() {
             <div className="story-visual">
               <img
                 className="story-image-main"
-                src="/img/about1.jpg"
+                src={`${import.meta.env.BASE_URL}img/about1.jpg`}
                 alt="The warm, intimate dining room at Sarab"
                 loading="lazy"
                 decoding="async"
               />
               <img
                 className="story-image-detail"
-                src="/img/about2.jpg"
+                src={`${import.meta.env.BASE_URL}img/about2.jpg`}
                 alt="A carefully plated Sarab dish"
                 loading="lazy"
                 decoding="async"

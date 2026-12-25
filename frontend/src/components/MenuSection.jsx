@@ -110,7 +110,7 @@ function MenuSection() {
               >
                 <div className="menu-card-image">
                   <img
-                    src={item.image || '/img/menu/1.jpg'}
+                    src={item.image || `${import.meta.env.BASE_URL}img/menu/1.jpg`}
                     alt={item.name}
                     loading="lazy"
                     decoding="async"

@@ -9,25 +9,25 @@ const testimonials = [
   {
     name: 'Mariam S.',
     role: 'Dinner guest',
-    image: '/img/testimonial/1.jpg',
+    image: `${import.meta.env.BASE_URL}img/testimonial/1.jpg`,
     review: 'A beautiful evening from the first course to the last. The service felt warm and considered.',
   },
   {
     name: 'Usman R.',
     role: 'Regular guest',
-    image: '/img/testimonial/2.jpg',
+    image: `${import.meta.env.BASE_URL}img/testimonial/2.jpg`,
     review: 'The seasonal menu is thoughtful, and every dish arrived with lovely attention to detail.',
   },
   {
     name: 'Amina K.',
     role: 'Celebration dinner',
-    image: '/img/testimonial/3.jpg',
+    image: `${import.meta.env.BASE_URL}img/testimonial/3.jpg`,
     review: 'We celebrated with family at Sarab and felt looked after throughout the whole evening.',
   },
   {
     name: 'Daniyal A.',
     role: 'Karachi local',
-    image: '/img/testimonial/4.jpg',
+    image: `${import.meta.env.BASE_URL}img/testimonial/4.jpg`,
     review: 'A calm dining room, beautiful flavours, and a team that makes you want to come back.',
   },
 ];

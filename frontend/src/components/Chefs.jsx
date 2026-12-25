@@ -33,7 +33,7 @@ function Chefs() {
               >
                 <div className="chef-image">
                   <img
-                    src={`/img/chefs/${index + 1}.jpg`}
+                    src={`${import.meta.env.BASE_URL}img/chefs/${index + 1}.jpg`}
                     alt={chef.name}
                     loading="lazy"
                     decoding="async"

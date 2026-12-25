@@ -208,7 +208,7 @@ section[id] {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(15, 15, 15, 0.96) 8%, rgba(15, 15, 15, 0.8) 48%, rgba(15, 15, 15, 0.44)),
-    url("/img/banner-img.jpg") center 48% / cover no-repeat;
+    url("../img/banner-img.jpg") center 48% / cover no-repeat;
 }
 
 .hero-content {
@@ -4478,7 +4478,7 @@ section[id] {
 }
 
 .site-hero-image {
-  background: url("/img/about1.jpg") center 48% / cover no-repeat;
+  background: url("../img/about1.jpg") center 48% / cover no-repeat;
   will-change: transform;
 }
 
@@ -5314,7 +5314,7 @@ section[id] {
   border-left: 1px solid rgba(212, 175, 55, 0.17);
   background:
     linear-gradient(135deg, rgba(15, 15, 15, 0.45), rgba(15, 15, 15, 0.93)),
-    url("/img/about2.jpg") center / cover;
+    url("../img/about2.jpg") center / cover;
 }
 
 .contact-invitation-number {

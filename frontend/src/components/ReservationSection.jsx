@@ -26,7 +26,7 @@ import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import 'react-day-picker/style.css';
 import toast from 'react-hot-toast';
-import api from '../services/api.js';
+import api, { isStaticDemo } from '../services/api.js';
 import ReservationPass from './ReservationPass.jsx';
 
 const zones = ['Indoor AC', 'Rooftop', 'VIP Booth'];
@@ -524,7 +524,11 @@ function ReservationSection() {
             }
           : current,
       );
-      toast.success('Your reservation request has been received.');
+      toast.success(
+        isStaticDemo
+          ? 'Demo reservation preview created; it was not sent.'
+          : 'Your reservation request has been received.',
+      );
     } catch (requestError) {
       if (requestError.response?.status === 409) {
         const message =
@@ -994,7 +998,7 @@ function ReservationSection() {
                                   return (
                                     <article className="wizard-preorder-item" key={item._id}>
                                       <img
-                                        src={item.image || '/img/menu/1.jpg'}
+                                        src={item.image || `${import.meta.env.BASE_URL}img/menu/1.jpg`}
                                         alt=""
                                         loading="lazy"
                                         decoding="async"
